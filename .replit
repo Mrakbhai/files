@@ -5,6 +5,7 @@ entrypoint = "index.html"
 
 [nix]
 channel = "stable-24_05"
+packages = ["openssh"]
 
 [unitTest]
 language = "nodejs"
@@ -17,6 +18,7 @@ publicDir = "dist"
 [[ports]]
 localPort = 5173
 externalPort = 80
+exposeLocalhost = true
 
 [agent]
 expertMode = true
